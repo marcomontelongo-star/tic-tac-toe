@@ -8,7 +8,9 @@ Open `tictactoe.html` directly in any browser — no build step, server, or depe
 
 ## Git workflow
 
-Every change must be committed with a clean, descriptive message and pushed to GitHub:
+**After every piece of work — no exceptions — commit and push to GitHub.** This ensures we never lose progress and can always revert to a working state.
+
+Commit frequently: after adding a feature, fixing a bug, updating a file, or making any meaningful change. Do not batch multiple unrelated changes into one commit.
 
 ```bash
 git add <file>
@@ -19,6 +21,11 @@ git push
 ```
 
 Remote: `https://github.com/marcomontelongo-star/tic-tac-toe`
+
+Commit message rules:
+- Use the imperative mood: "Add AI opponent" not "Added AI opponent"
+- First line max 72 characters
+- Describe *what* changed and *why*, not *how*
 
 ## Architecture
 
